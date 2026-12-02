@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.yourname.cwebplacement.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "EntityMixin",
+    "ItemCooldownsMixin",
+    "PlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
