@@ -17,7 +17,6 @@ public class ModConfig {
     public boolean noItemSwitchCooldownEnabled = true;
     public boolean noAirMiningPenaltyEnabled = true;
     public boolean waterPlacementEnabled = true;
-    public boolean noCobwebSlowEnabled = true;
 
     public static ModConfig get() {
         return instance;

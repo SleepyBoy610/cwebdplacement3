@@ -39,8 +39,7 @@ public class ConfigScreen extends Screen {
         y += SPACING;
         addToggle(centerX, y, "Sneak Water Placement", () -> cfg.waterPlacementEnabled, v -> cfg.waterPlacementEnabled = v);
         y += SPACING;
-        addToggle(centerX, y, "No Cobweb Slow", () -> cfg.noCobwebSlowEnabled, v -> cfg.noCobwebSlowEnabled = v);
-        y += SPACING + 6;
+        y += 6;
 
         this.addRenderableWidget(Button.builder(Component.literal("Close"), b -> this.onClose())
                 .bounds(centerX, y, BUTTON_WIDTH, BUTTON_HEIGHT).build());
